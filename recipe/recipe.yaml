@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.7.6"
+  version: "2.8.0"
   mpl_min: "3.9"
   mpl_max: "3.12"
 
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://github.com/ultraplot/ultraplot/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 36ae855e9161257672be308dbb927fddab3187ceaf4aa6f001ed7f6b889cfd86
+  sha256: 51f91ea85e5fab4188f05bbd516e0014416e3902d0b7f9342a3e697060744b57
 
 build:
   number: 0
